@@ -41,7 +41,7 @@ document.getElementById('enquiry').addEventListener('submit', function (e) {
   e.preventDefault();
   const f = this.elements;
   const body = 'Name: ' + f.n.value + '\nContact: ' + f.c.value + '\n\n' + f.m.value;
-  location.href = 'mailto:sb88engineerng@gmail.com?subject=' +
+  location.href = 'mailto:sb88engineering@gmail.com?subject=' +
     encodeURIComponent('Enquiry from website') + '&body=' + encodeURIComponent(body);
 });
 

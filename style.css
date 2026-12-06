@@ -432,11 +432,12 @@ td:first-child{color:var(--c-blue-soft);font-weight:600;font-variant-numeric:tab
 td:nth-child(2){color:var(--ink);font-weight:600}
 /* <strong> stays for emphasis, but every accuracy value reads the same */
 td strong{font-weight:inherit;color:inherit}
-#machinery td:nth-child(5),
-#machinery td:nth-child(6),
+#machinery table{min-width:0}
 #machinery td:nth-child(7){white-space:nowrap}
 #machinery td:nth-child(2),
-#machinery td:nth-child(3){white-space:nowrap}
+#machinery td:nth-child(3),
+#machinery td:nth-child(5),
+#machinery td:nth-child(6){white-space:normal}
 
 /* galleries */
 .gal{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr))}
